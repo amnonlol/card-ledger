@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "published_at": "2026-12-18T11:38:04.323Z",
+  "catalog": {
+    "file": "catalog-3e4b7de8e6fcc434.db.gz",
+    "bytes": 12004892
+  },
+  "private": {
+    "file": "private-2ad1372dd209d173.bin",
+    "bytes": 54774
+  },
+  "kdf": {
+    "name": "PBKDF2-SHA-256",
+    "salt": "ieKfr7GoN2xBQa8clB+60Q==",
+    "iterations": 600000
+  }
+}
